@@ -1,0 +1,326 @@
+:root {
+  --accent: #d85d2f;
+  --accent-contrast: #fff8f2;
+  --accent-secondary: #2d6a5b;
+  --accent-strong: #a53d19;
+  --card-border: rgba(23, 20, 17, 0.12);
+  --hero-glow: rgba(216, 93, 47, 0.18);
+  --page-bg: #f5eedf;
+  --page-grid: rgba(23, 20, 17, 0.06);
+  --shadow: 0 24px 60px rgba(66, 43, 27, 0.18);
+  --surface: rgba(255, 255, 255, 0.74);
+  --surface-accent: rgba(216, 93, 47, 0.1);
+  --surface-strong: #fffaf2;
+  --text-muted: rgba(23, 20, 17, 0.68);
+  --text-strong: #171411;
+}
+
+
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: "Space Grotesk", "Avenir Next", "Segoe UI", sans-serif;
+  color: var(--text-strong);
+  background:
+    radial-gradient(circle at 12% 16%, var(--hero-glow), transparent 28%),
+    radial-gradient(circle at 88% 20%, rgba(45, 106, 91, 0.16), transparent 30%),
+    linear-gradient(180deg, #fbf6eb 0%, var(--page-bg) 100%);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(var(--page-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--page-grid) 1px, transparent 1px);
+  background-size: 26px 26px;
+  mask-image: radial-gradient(circle at center, black 34%, transparent 100%);
+}
+
+.mockup-page {
+  min-height: 100vh;
+  padding: 40px;
+}
+
+.mockup-shell {
+  position: relative;
+  max-width: 1240px;
+  margin: 0 auto;
+  border-radius: 32px;
+  border: 1px solid var(--card-border);
+  background: linear-gradient(180deg, rgba(255, 252, 246, 0.88) 0%, rgba(255, 248, 236, 0.82) 100%);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.mockup-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 24px;
+  border-bottom: 1px solid var(--card-border);
+  background: rgba(255, 255, 255, 0.46);
+  backdrop-filter: blur(14px);
+}
+
+.mockup-topbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font: 600 12px/1.2 "IBM Plex Mono", monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.mockup-topbar-brand-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--accent), var(--accent-secondary));
+  box-shadow: 0 0 0 6px rgba(216, 93, 47, 0.08);
+}
+
+.mockup-topbar-meta {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.mockup-pill {
+  border-radius: 999px;
+  padding: 8px 12px;
+  border: 1px solid var(--card-border);
+  background: rgba(255, 255, 255, 0.76);
+  font: 500 12px/1 "IBM Plex Mono", monospace;
+  color: var(--text-muted);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(320px, 0.9fr);
+  gap: 28px;
+  padding: 30px 30px 18px;
+}
+
+.hero-copy-block,
+.insight-panel,
+.feature-card {
+  position: relative;
+  border: 1px solid var(--card-border);
+  border-radius: 28px;
+  background: var(--surface);
+  backdrop-filter: blur(16px);
+}
+
+.hero-copy-block {
+  padding: 34px;
+}
+
+.hero-copy-block::after {
+  content: "";
+  position: absolute;
+  right: -28px;
+  top: 20px;
+  width: 200px;
+  height: 200px;
+  border-radius: 999px;
+  background: radial-gradient(circle, var(--hero-glow), transparent 72%);
+  pointer-events: none;
+}
+
+.hero-kicker {
+  margin: 0;
+  font: 600 13px/1.1 "IBM Plex Mono", monospace;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-secondary);
+}
+
+.hero-title {
+  max-width: 10ch;
+  margin: 18px 0 0;
+  font-size: 64px;
+  line-height: 0.94;
+  letter-spacing: -0.06em;
+}
+
+.hero-copy {
+  max-width: 560px;
+  margin: 18px 0 0;
+  font-size: 18px;
+  line-height: 1.65;
+  color: var(--text-muted);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 26px;
+}
+
+.mockup-button {
+  border: none;
+  border-radius: 999px;
+  padding: 13px 18px;
+  font: inherit;
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+}
+
+.mockup-button:hover {
+  transform: translateY(-1px);
+}
+
+.mockup-button.is-primary {
+  color: var(--accent-contrast);
+  background: linear-gradient(135deg, var(--accent), var(--accent-secondary));
+  box-shadow: 0 16px 32px rgba(45, 106, 91, 0.2);
+}
+
+.mockup-button.is-secondary {
+  color: var(--text-strong);
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid var(--card-border);
+}
+
+.insight-panel {
+  display: grid;
+  gap: 18px;
+  padding: 28px;
+  align-content: start;
+  background:
+    linear-gradient(160deg, rgba(255, 255, 255, 0.86) 0%, rgba(255, 247, 238, 0.7) 100%);
+}
+
+.insight-eyebrow {
+  margin: 0;
+  font: 600 12px/1.1 "IBM Plex Mono", monospace;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.insight-value {
+  margin: 0;
+  font-size: 34px;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.insight-copy {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--text-muted);
+}
+
+.signal-list {
+  display: grid;
+  gap: 10px;
+}
+
+.signal-chip {
+  padding: 12px 14px;
+  border-radius: 18px;
+  border: 1px solid var(--card-border);
+  background: rgba(255, 255, 255, 0.78);
+  font: 500 13px/1.4 "IBM Plex Mono", monospace;
+  color: var(--text-strong);
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  padding: 0 30px 30px;
+}
+
+.feature-card {
+  padding: 24px;
+  min-height: 210px;
+}
+
+.feature-title {
+  margin: 0 0 12px;
+  font-size: 24px;
+  letter-spacing: -0.04em;
+}
+
+.feature-copy {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--text-muted);
+}
+
+@media (max-width: 980px) {
+  .mockup-page {
+    padding: 22px;
+  }
+
+  .hero-grid,
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-title {
+    max-width: none;
+    font-size: 48px;
+  }
+}
+
+@media (max-width: 720px) {
+  .mockup-page {
+    padding: 14px;
+  }
+
+  .mockup-topbar,
+  .hero-grid,
+  .feature-grid {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .hero-copy-block,
+  .insight-panel,
+  .feature-card {
+    border-radius: 22px;
+  }
+
+  .hero-copy-block {
+    padding: 22px;
+  }
+
+  .hero-title {
+    font-size: 40px;
+  }
+}
+
+
+
+/* Node overrides */
+
+[data-ca-node="signal-one"] {
+  background: #4f8d7e;
+}
+
+[data-ca-node="signal-two"] {
+  background: pink;
+}

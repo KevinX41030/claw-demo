@@ -1,0 +1,113 @@
+{
+  "tokens": {
+    "--page-bg": "#f5eedf",
+    "--page-grid": "rgba(23, 20, 17, 0.06)",
+    "--surface": "rgba(255, 255, 255, 0.74)",
+    "--surface-strong": "#fffaf2",
+    "--surface-accent": "rgba(216, 93, 47, 0.1)",
+    "--text-strong": "#171411",
+    "--text-muted": "rgba(23, 20, 17, 0.68)",
+    "--accent": "#d85d2f",
+    "--accent-strong": "#a53d19",
+    "--accent-contrast": "#fff8f2",
+    "--accent-secondary": "#2d6a5b",
+    "--card-border": "rgba(23, 20, 17, 0.12)",
+    "--hero-glow": "rgba(216, 93, 47, 0.18)",
+    "--shadow": "0 24px 60px rgba(66, 43, 27, 0.18)"
+  },
+  "nodes": {
+    "page-shell": {
+      "styles": {}
+    },
+    "hero-copy-block": {
+      "styles": {}
+    },
+    "hero-kicker": {
+      "text": "HTML-native creative direction",
+      "styles": {}
+    },
+    "hero-title": {
+      "text": "Turn a conversation into a living HTML mockup.",
+      "styles": {}
+    },
+    "hero-copy": {
+      "text": "Select a block, describe the visual direction, and apply a diff-backed proposal that rewrites the mockup source.",
+      "styles": {}
+    },
+    "hero-actions": {
+      "styles": {}
+    },
+    "primary-cta": {
+      "text": "Start the mockup",
+      "styles": {}
+    },
+    "secondary-cta": {
+      "text": "Inspect the canvas",
+      "styles": {}
+    },
+    "insight-panel": {
+      "styles": {}
+    },
+    "insight-label": {
+      "text": "Style draft",
+      "styles": {}
+    },
+    "insight-value": {
+      "text": "Ready for AI iteration",
+      "styles": {}
+    },
+    "insight-copy": {
+      "text": "This panel mirrors an Onlook-style loop: DOM inspect, source diff, and apply.",
+      "styles": {}
+    },
+    "signal-one": {
+      "text": "Structured HTML",
+      "styles": {
+        "background": "#4f8d7e"
+      }
+    },
+    "signal-two": {
+      "text": "Token-driven CSS",
+      "styles": {
+        "background": "pink"
+      }
+    },
+    "signal-three": {
+      "text": "Local action history",
+      "styles": {}
+    },
+    "feature-card-1": {
+      "styles": {}
+    },
+    "feature-title-1": {
+      "text": "Inspect the real canvas",
+      "styles": {}
+    },
+    "feature-copy-1": {
+      "text": "Every selectable block carries a stable node id so the proposal engine can target the same element again after refresh.",
+      "styles": {}
+    },
+    "feature-card-2": {
+      "styles": {}
+    },
+    "feature-title-2": {
+      "text": "Generate before applying",
+      "styles": {}
+    },
+    "feature-copy-2": {
+      "text": "The assistant creates a patch preview instead of mutating the design immediately, which keeps edits reviewable.",
+      "styles": {}
+    },
+    "feature-card-3": {
+      "styles": {}
+    },
+    "feature-title-3": {
+      "text": "Exportable HTML mockup",
+      "styles": {}
+    },
+    "feature-copy-3": {
+      "text": "The design state renders into real HTML and CSS, so the output can act as a lightweight design artifact outside Figma.",
+      "styles": {}
+    }
+  }
+}
